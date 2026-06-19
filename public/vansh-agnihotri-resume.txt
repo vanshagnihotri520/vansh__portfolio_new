@@ -1,0 +1,82 @@
+======================================================================
+                     VANSH AGNIHOTRI - RESUME
+======================================================================
+Full Stack Developer | BCA Student
+Kanpur, Uttar Pradesh, India | +91 9569534925
+vanshagnihotri520@gmail.com | linkedin.com/in/vanshagnihotri-0474903a6
+
+----------------------------------------------------------------------
+RESUME HEADLINE
+----------------------------------------------------------------------
+"Building Modern Web Experiences with Creativity, Performance, and Innovation"
+
+----------------------------------------------------------------------
+PROFESSIONAL SUMMARY
+----------------------------------------------------------------------
+BCA student at PSIT College of Higher Education with a strong interest 
+in Full Stack Development and Software Engineering. Enjoy building 
+modern web applications that solve real-world problems and improve 
+productivity. Focus is on creating clean user interfaces, responsive 
+designs, and efficient backend systems that deliver smooth user experiences.
+
+----------------------------------------------------------------------
+EDUCATION
+----------------------------------------------------------------------
+PSIT College of Higher Education
+Bachelor of Computer Applications (BCA) - Computer Science
+Kanpur, Uttar Pradesh, India
+
+----------------------------------------------------------------------
+TECHNICAL SKILLS
+----------------------------------------------------------------------
+* Frontend: HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS
+* Programming Languages: C, C++, Python
+* Database: SQL
+* Developer Tools: Git, GitHub, VS Code
+* Methodologies: Progressive Web Applications (PWA), Responsive Design,
+  Local Storage Persistence
+
+----------------------------------------------------------------------
+PROJECTS
+----------------------------------------------------------------------
+1. Multi-Currency Money Tracker
+   * Description: Smart finance tracking web app for real-time currency 
+     conversions and expense management.
+   * Tech Stack: React, JavaScript, Tailwind CSS
+
+2. Todo List Application
+   * Description: Modern task organizer with list filters and browser persistence.
+   * Tech Stack: HTML, CSS, JavaScript, Local Storage
+
+3. Gym Freaks - Fitness Landing Page
+   * Description: Responsive workout portal showcasing trainer profiles 
+     and subscription packages.
+   * Tech Stack: React, Tailwind CSS
+
+4. Study Board
+   * Description: Academic dashboard containing note taking systems 
+     and planner lists.
+   * Tech Stack: React, JavaScript, Local Storage
+
+5. Neon Quiz Scientific Calculator
+   * Description: Dual-input calculator with complete math functions 
+     and dark neon theme.
+   * Tech Stack: HTML, CSS, JavaScript
+
+6. Game Hub - Tic Tac Toe
+   * Description: Dynamic 2-player board game with scoreboard 
+     indicators and slide animations.
+   * Tech Stack: JavaScript, CSS
+
+7. Restaurant Website
+   * Description: Culinary landing page displaying menu items 
+     and online booking forms.
+   * Tech Stack: React, Tailwind CSS
+
+----------------------------------------------------------------------
+CAREER OBJECTIVE
+----------------------------------------------------------------------
+To secure an internship or entry-level software development role 
+where I can apply my technical skills, improve my development 
+expertise, and contribute to impactful digital solutions.
+======================================================================
